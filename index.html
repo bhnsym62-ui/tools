@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>9 Tools</title>
+</head>
+<body>
+<h1>9 Tools</h1>
+<h3>1 - Calculator</h3>
+<input id=d readonly><br><br>
+<button onclick="d.value+=7">7</button>
+<button onclick="d.value+=8">8</button>
+<button onclick="d.value+=9">9</button>
+<button onclick="d.value+='+'">+</button><br>
+<button onclick="d.value+=4">4</button>
+<button onclick="d.value+=5">5</button>
+<button onclick="d.value+=6">6</button>
+<button onclick="d.value+='-'">-</button><br>
+<button onclick="d.value+=1">1</button>
+<button onclick="d.value+=2">2</button>
+<button onclick="d.value+=3">3</button>
+<button onclick="d.value+='*'">*</button><br>
+<button onclick="d.value+=0">0</button>
+<button onclick="d.value+='.'">.</button>
+<button onclick="d.value+='/'">/</button>
+<button onclick="d.value=eval(d.value)">=</button>
+<button onclick="d.value=''">C</button>
+<h3>2 - Currency</h3>
+<input id=a type=number placeholder="EGP">
+<button onclick="b.value=a.value*0.021">Convert</button>
+<input id=b readonly>
+<h3>3 - Units</h3>
+<input id=u type=number placeholder="Meter">
+<button onclick="u2.value=u.value/1000">Convert</button>
+<input id=u2 readonly>
+<h3>4 - Age</h3>
+<input id=y type=number placeholder="Birth Year">
+<button onclick="c.value=2026-y.value">Age</button>
+<input id=c readonly>
+<h3>5 - Percent</h3>
+<input id=p1 type=number placeholder="Number">
+<input id=p2 type=number placeholder="Percent">
+<button onclick="p3.value=p1.value*p2.value/100">Result</button>
+<input id=p3 readonly>
+<h3>6 - BMI</h3>
+<input id=w type=number placeholder="Weight KG">
+<input id=h type=number placeholder="Height CM">
+<button onclick="bm.value=w.value/((h.value/100)*(h.value/100))">BMI</button>
+<input id=bm readonly>
+<h3>7 - Prayer Cairo</h3>
+<p>Fajr 5:00 | Dhuhr 11:50 | Asr 2:50 | Maghrib 5:00 | Isha 6:20</p>
+<h3>8 - Stopwatch</h3>
+<input id=t value=0 readonly>
+<button onclick="setInterval(()=>{t.value++},1000)">Start</button>
+<button onclick="t.value=0">Reset</button>
+<h3>9 - Date</h3>
+<button onclick="dt.value=new Date()">Today</button>
+<input id=dt readonly>
+</body>
+  </html>
