@@ -1,60 +1,79 @@
 <!DOCTYPE html>
-<html>
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<title>9 Tools</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أدواتي | 20 أداة مجانية</title>
+<style>
+body{font-family:Arial;background:#f0f2f5;margin:0;padding:12px}
+h1{text-align:center;color:#6a11cb;margin-bottom:0}
+.sub{text-align:center;color:#666}
+.menu{text-align:center;background:#fff;padding:10px;border-radius:12px}
+.menu a{margin:5px;color:#2575fc;text-decoration:none;font-weight:bold}
+.card{background:#fff;border-radius:15px;padding:15px;margin:12px 0;box-shadow:0 2px 10px #0001}
+.card h3{margin:0 0 10px;color:#2575fc}
+input,textarea,select{width:92%;padding:10px;margin:5px 0;border:1px solid #ddd;border-radius:8px;font-size:16px}
+button{padding:10px 15px;margin:3px;border:0;border-radius:8px;background:#6a11cb;color:#fff;font-size:16px}
+.calc button{width:22%;background:#eee;color:#000;font-weight:bold}
+.calc button.eq{background:#2575fc;color:#fff}
+.pray{display:flex;justify-content:space-between;background:#e8f5e9;padding:10px;border-radius:10px}
+.pray div{text-align:center}
+.pray b{display:block}
+</style>
 </head>
 <body>
-<h1>9 Tools</h1>
-<h3>1 - Calculator</h3>
-<input id=d readonly><br><br>
-<button onclick="d.value+=7">7</button>
-<button onclick="d.value+=8">8</button>
-<button onclick="d.value+=9">9</button>
-<button onclick="d.value+='+'">+</button><br>
-<button onclick="d.value+=4">4</button>
-<button onclick="d.value+=5">5</button>
-<button onclick="d.value+=6">6</button>
-<button onclick="d.value+='-'">-</button><br>
-<button onclick="d.value+=1">1</button>
-<button onclick="d.value+=2">2</button>
-<button onclick="d.value+=3">3</button>
-<button onclick="d.value+='*'">*</button><br>
-<button onclick="d.value+=0">0</button>
-<button onclick="d.value+='.'">.</button>
-<button onclick="d.value+='/'">/</button>
-<button onclick="d.value=eval(d.value)">=</button>
-<button onclick="d.value=''">C</button>
-<h3>2 - Currency</h3>
-<input id=a type=number placeholder="EGP">
-<button onclick="b.value=a.value*0.021">Convert</button>
-<input id=b readonly>
-<h3>3 - Units</h3>
-<input id=u type=number placeholder="Meter">
-<button onclick="u2.value=u.value/1000">Convert</button>
-<input id=u2 readonly>
-<h3>4 - Age</h3>
-<input id=y type=number placeholder="Birth Year">
-<button onclick="c.value=2026-y.value">Age</button>
-<input id=c readonly>
-<h3>5 - Percent</h3>
-<input id=p1 type=number placeholder="Number">
-<input id=p2 type=number placeholder="Percent">
-<button onclick="p3.value=p1.value*p2.value/100">Result</button>
-<input id=p3 readonly>
-<h3>6 - BMI</h3>
-<input id=w type=number placeholder="Weight KG">
-<input id=h type=number placeholder="Height CM">
-<button onclick="bm.value=w.value/((h.value/100)*(h.value/100))">BMI</button>
-<input id=bm readonly>
-<h3>7 - Prayer Cairo</h3>
-<p>Fajr 5:00 | Dhuhr 11:50 | Asr 2:50 | Maghrib 5:00 | Isha 6:20</p>
-<h3>8 - Stopwatch</h3>
-<input id=t value=0 readonly>
-<button onclick="setInterval(()=>{t.value++},1000)">Start</button>
-<button onclick="t.value=0">Reset</button>
-<h3>9 - Date</h3>
-<button onclick="dt.value=new Date()">Today</button>
-<input id=dt readonly>
+<h1>✨ أدواتي ✨</h1>
+<p class="sub">20 أداة مجانية في مكان واحد</p>
+<div class="menu"><a href="#tools">الأدوات</a> | <a href="#about">من نحن</a> | <a href="#privacy">سياسة الخصوصية</a></div>
+<div id="tools">
+<div class="card calc"><h3>🧮 1 - آلة حاسبة</h3>
+<input id=d readonly placeholder="0"><br>
+<button onclick="d.value+=7">7</button><button onclick="d.value+=8">8</button><button onclick="d.value+=9">9</button><button onclick="d.value+='+'">+</button><br>
+<button onclick="d.value+=4">4</button><button onclick="d.value+=5">5</button><button onclick="d.value+=6">6</button><button onclick="d.value+='-'">-</button><br>
+<button onclick="d.value+=1">1</button><button onclick="d.value+=2">2</button><button onclick="d.value+=3">3</button><button onclick="d.value+='*'">×</button><br>
+<button onclick="d.value+=0">0</button><button onclick="d.value+='.'">.</button><button onclick="d.value+='/'">÷</button><button class="eq" onclick="d.value=eval(d.value)">=</button><br>
+<button style="width:92%;background:#ff4757" onclick="d.value=''">مسح C</button></div>
+<div class="card"><h3>💵 2 - تحويل عملة جنيه لدولار</h3>
+<input id=a type=number placeholder="المبلغ بالجنيه"><button onclick="b.value=(a.value*0.021).toFixed(2)+' $'">تحويل</button><input id=b readonly></div>
+<div class="card"><h3>📏 3 - تحويل متر لكيلو متر</h3>
+<input id=u type=number placeholder="بالمتر"><button onclick="u2.value=u.value/1000+' كم'">تحويل</button><input id=u2 readonly></div>
+<div class="card"><h3>🎂 4 - احسب عمرك</h3>
+<input id=y type=number placeholder="سنة ميلادك"><button onclick="c.value='عمرك '+(2026-y.value)+' سنة'">احسب</button><input id=c readonly></div>
+<div class="card"><h3>📊 5 - حساب النسبة</h3>
+<input id=p1 type=number placeholder="الرقم"><input id=p2 type=number placeholder="النسبة %"><button onclick="p3.value=p1.value*p2.value/100">النتيجة</button><input id=p3 readonly></div>
+<div class="card"><h3>⚖️ 6 - مؤشر كتلة الجسم BMI</h3>
+<input id=w type=number placeholder="الوزن"><input id=h type=number placeholder="الطول بالسم"><button onclick="bm.value=(w.value/((h.value/100)*(h.value/100))).toFixed(1)">احسب</button><input id=bm readonly></div>
+<div class="card"><h3>🕌 7 - مواقيت الصلاة القاهرة</h3>
+<div class="pray"><div><b>الفجر</b>5:00</div><div><b>الظهر</b>11:50</div><div><b>العصر</b>2:50</div><div><b>المغرب</b>5:00</div><div><b>العشاء</b>6:20</div></div></div>
+<div class="card"><h3>⏱️ 8 - ساعة توقيت</h3>
+<input id=t value=0 readonly><button onclick="if(!window.si)window.si=setInterval(()=>{t.value++},1000)">ابدأ</button><button onclick="clearInterval(window.si);window.si=null">قف</button><button onclick="t.value=0">تصفير</button></div>
+<div class="card"><h3>📅 9 - تاريخ اليوم</h3>
+<button onclick="dt.value=new Date().toLocaleDateString('ar-EG')">اعرف التاريخ</button><input id=dt readonly></div>
+<div class="card"><h3>🔐 10 - مولد كلمة سر</h3>
+<button onclick="ps.value=Math.random().toString(36).slice(2,10)+Math.random().toString(36).slice(2,10)+'!A'">ولد كلمة سر</button><input id=ps readonly></div>
+<div class="card"><h3>🔢 11 - رقم عشوائي</h3>
+<button onclick="rn.value=Math.floor(Math.random()*100)+1">ولد رقم 1-100</button><input id=rn readonly></div>
+<div class="card"><h3>✍️ 12 - عداد الكلمات</h3>
+<textarea id=txt placeholder="اكتب هنا..."></textarea><button onclick="wc.value='الكلمات: '+txt.value.trim().split(/\s+/).length+' | الحروف: '+txt.value.length">احسب</button><input id=wc readonly></div>
+<div class="card"><h3>🔤 13 - تحويل النص</h3>
+<input id=tx placeholder="اكتب نص انجليزي"><button onclick="tx.value=tx.value.toUpperCase()">كبير ABC</button><button onclick="tx.value=tx.value.toLowerCase()">صغير abc</button></div>
+<div class="card"><h3>🎨 14 - اختار لون</h3>
+<input type=color id=col onchange="document.body.style.background=col.value"><p>دوس واختار لون الخلفية</p></div>
+<div class="card"><h3>🌡️ 15 - تحويل حرارة</h3>
+<input id=cel type=number placeholder="بالسيليزي"><button onclick="fah.value=(cel.value*9/5+32)+' فهرنهايت'">تحويل</button><input id=fah readonly></div>
+<div class="card"><h3>📝 16 - مفكرة</h3>
+<textarea id=note placeholder="اكتب ملاحظاتك..."></textarea><button onclick="localStorage.setItem('n',note.value);alert('اتحفظت')">حفظ</button><button onclick="note.value=localStorage.getItem('n')||''">استرجاع</button></div>
+<div class="card"><h3>📐 17 - مساحة المستطيل</h3>
+<input id=l1 type=number placeholder="الطول"><input id=l2 type=number placeholder="العرض"><button onclick="l3.value=l1.value*l2.value+' متر مربع'">احسب</button><input id=l3 readonly></div>
+<div class="card"><h3>⏳ 18 - مؤقت تنازلي</h3>
+<input id=cd type=number placeholder="ثواني مثلا 60"><button onclick="clearInterval(window.cd2);let s=cd.value;window.cd2=setInterval(()=>{cd.value=s--;if(s<0){clearInterval(window.cd2);alert('خلص الوقت!')}},1000)">ابدأ</button></div>
+<div class="card"><h3>💡 19 - حكمة اليوم</h3>
+<button onclick="hk.value=['اجتهد اليوم تنجح بكرة','الصبر مفتاح الفرج','خير الكلام ما قل ودل','لا تؤجل عمل اليوم'][Math.floor(Math.random()*4)]">حكمة جديدة</button><input id=hk readonly></div>
+<div class="card"><h3>🎲 20 - لعبة النرد</h3>
+<button onclick="dice.value='طلعلك رقم: '+(Math.floor(Math.random()*6)+1)">ارمي النرد</button><input id=dice readonly></div>
+</div>
+<div class="card" id="about"><h3>👋 من نحن</h3><p>موقع أدواتي هو موقع مجاني يقدم أدوات يومية سهلة وسريعة بدون تحميل، مثل الآلة الحاسبة وتحويل العملات وحساب العمر وغيرها.</p></div>
+<div class="card" id="privacy"><h3>🔒 سياسة الخصوصية</h3><p>نحن نحترم خصوصيتك. هذا الموقع لا يجمع أي بيانات شخصية. جميع الأدوات تعمل على جهازك فقط.</p></div>
+<p style="text-align:center;color:#888">صُنع بحب ❤️ - أدواتي 2026</p>
 </body>
-  </html>
+                                             </html>
